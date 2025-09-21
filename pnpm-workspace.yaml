@@ -1,0 +1,7 @@
+packages:
+  - example
+  - explorer
+
+onlyBuiltDependencies:
+  - '@tailwindcss/oxide'
+  - esbuild

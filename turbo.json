@@ -1,0 +1,12 @@
+{
+  "ui": "stream",
+  "pipeline": {
+    "build": {
+      "outputs": ["dist/**"]
+    },
+    "deploy": {
+      "dependsOn": ["build"],
+      "cache": false
+    }
+  }
+}
